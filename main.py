@@ -5,6 +5,7 @@ LINE = "Five stars for the food, one star for the career: you work all day, come
 
 def write_entry(line: str) -> str:
     """Return the entry as one clean line."""
+    # Collapse any extra whitespace so the joke stays a single clean line.
     cleaned = " ".join(line.split())
     if not 1 <= len(cleaned) <= 199:
         raise ValueError(f"entry must be 1-199 chars, got {len(cleaned)}")
